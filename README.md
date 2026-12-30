@@ -34,11 +34,11 @@ I build and run Kubernetes platforms on AWS and Azure, and I make open-source to
 ## From the handbook
 
 <!-- WRITING:START -->
+- **[kubestronaut-learn](https://blog.cjoga.cloud/learn/kubestronaut-learn)** &nbsp;·&nbsp; _guide_ &nbsp;·&nbsp; 2026-12-30
 - **[CKAD guide](https://blog.cjoga.cloud/learn/ckad)** &nbsp;·&nbsp; _guide_ &nbsp;·&nbsp; 2026-08-10
 - **[kubestronaut-sim](https://blog.cjoga.cloud/learn/kubestronaut-sim)** &nbsp;·&nbsp; _guide_ &nbsp;·&nbsp; 2026-08-10
 - **[RHCE (EX294) guide](https://blog.cjoga.cloud/learn/rhce)** &nbsp;·&nbsp; _guide_ &nbsp;·&nbsp; 2026-07-05
 - **[AI in DevOps — be a power user, not a casual one](https://blog.cjoga.cloud/me/opinions/ai-in-devops-power-user)** &nbsp;·&nbsp; _opinion_ &nbsp;·&nbsp; 2026-05-13
-- **[Certifications expire, and that's the point](https://blog.cjoga.cloud/me/opinions/certifications-expire)** &nbsp;·&nbsp; _opinion_ &nbsp;·&nbsp; 2026-05-13
 <!-- WRITING:END -->
 
 [cjoga.cloud](https://cjoga.cloud) · [Handbook](https://blog.cjoga.cloud) · [LinkedIn](https://www.linkedin.com/in/cjoga) · [Email](mailto:josejoga.opx@gmail.com)
